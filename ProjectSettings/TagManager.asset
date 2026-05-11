@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - New tag
+  - Apple
+  - trap
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - grould
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: backgrould
+    uniqueID: 1002824163
+    locked: 0
+  - name: grould
+    uniqueID: 3927827957
+    locked: 0
+  - name: foregrould
+    uniqueID: 3104193691
+    locked: 0
+  - name: player
+    uniqueID: 3614495723
+    locked: 0
+  - name: Item
+    uniqueID: 1691175529
+    locked: 0
+  - name: Ui
+    uniqueID: 667255493
+    locked: 0
+  m_RenderingLayers:
+  - Default
